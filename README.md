@@ -1,6 +1,17 @@
 # Worldsmith 1.0.0
 
-An offline worldbuilding and character-reference companion to Wordless. This is the standalone Windows x64 source build kit, not a compiled executable. See START_HERE.txt first.
+An offline worldbuilding and character-reference companion to Wordless.
+https://github.com/hackintyre/wordless/tree/main
+
+Offline desktop worldbuilding studio — source and automated Windows build kit.
+**This archive does not contain a precompiled EXE.**
+
+## Build and run
+1. Extract the ZIP to a NEW local folder on Windows 10/11 x64 (Intel/AMD).
+2. Double-click `BUILD_WORLDSMITH_EXE.bat`. Keep internet connected for dependency/build-tool downloads.
+3. Wait for SUCCESS. Access the new `dist` folder, then `win-unpacked`.
+4. Launch the `Worldsmith.exe` program.
+5. Test on copies of documents, then disconnect networking and test again.
 
 ## Projects and entries
 
